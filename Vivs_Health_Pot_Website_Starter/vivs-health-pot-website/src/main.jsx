@@ -86,6 +86,43 @@ function App() {
           <Reveal delay={.15}><div className="intro-text"><p>We bring together poultry, hatchery work and farm-grown produce. Whether you're looking for chicks, need an egg-hatching service or want to enquire about fresh farm produce, we'd love to hear from you.</p><a className="text-link dark-link" href="#contact">Get to know the farm <ArrowRight size={16}/></a></div></Reveal>
         </div>
       </section>
+      
+      <section className="founder section-pad" id="viv">
+        <div className="founder-photo-wrap">
+          <img
+            src="/viv-founder.jpg"
+            alt="Viv wearing her Viv's Health Pot farm uniform"
+            className="founder-photo"
+            loading="lazy"
+          />
+          <span className="founder-photo-caption">
+            THE FACE BEHIND THE FARM
+          </span>
+        </div>
+
+        <div className="founder-copy">
+          <Reveal>
+            <p className="eyebrow">MEET VIV</p>
+
+            <h2 className="display">
+              A personal touch.<br />
+              <i>A growing vision.</i>
+            </h2>
+
+            <p>
+              Every farm has a story, and Viv's is one of care,
+              hard work and a passion for growing. Get to know
+              the person behind Viv's Health Pot and the work
+              that brings the farm together.
+            </p>
+
+            <a className="text-link dark-link" href="#contact">
+              Connect with the farm <ArrowRight size={16} />
+            </a>
+          </Reveal>
+        </div>
+      </section>
+
 
       <section className="offerings section-pad" id="offerings">
         <div className="section-heading"><Reveal><p className="eyebrow">WHAT WE DO</p><h2 className="display">A farm with<br/><i>many roots.</i></h2></Reveal><Reveal delay={.15}><p className="section-note">Explore the farm's recorded products and activities. Availability and current pricing are confirmed directly with the team.</p></Reveal></div>
