@@ -10,3 +10,63 @@
 @media(max-width:900px){.nav{padding:0 5vw}.nav-links{gap:18px}.nav-cta{display:none}.section-pad{padding:95px 7vw}.offer-grid{grid-template-columns:repeat(2,1fr)}.offer-photo{height:230px}.manifesto-panel{padding:80px 8%}.intro-grid{gap:6%}}
 @media(max-width:650px){.nav{height:70px}.brand{font-size:11px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:70px;left:0;width:100%;padding:25px 7vw 30px;background:#f2f0e8;flex-direction:column;gap:22px;border-top:1px solid #ddd}.nav-links.open{display:flex}.hero{min-height:710px;height:92vh;padding:70px 7vw 30px}.hero-bg{background-position:58% center}.hero h1{font-size:clamp(56px,15vw,86px)}.hero-copy{font-size:13px;max-width:320px}.hero-actions{align-items:flex-start;flex-direction:column;gap:23px}.hero-bottom{left:7vw;right:7vw;font-size:7px}.section-pad{padding:78px 7vw}.intro-grid{grid-template-columns:1fr;gap:30px}.display{font-size:58px}.intro-text{max-width:none}.section-heading{display:block;margin-bottom:35px}.section-note{margin-top:24px}.offer-grid{grid-template-columns:1fr;gap:24px}.offer-photo{height:270px}.offer-info p{min-height:0}.manifesto{grid-template-columns:1fr}.manifesto-image{min-height:330px}.manifesto-panel{padding:75px 7vw 90px}.enquiry .display{font-size:52px}.footer-top{align-items:flex-start;gap:25px;flex-wrap:wrap;padding-bottom:45px}.footer-top p{font-size:24px}.footer-bottom{gap:12px;flex-wrap:wrap;font-size:8px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Founder section — Meet Viv */
+.founder {
+  background: #f2f0e8;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  gap: 9%;
+  align-items: center;
+}
+
+.founder-photo-wrap {
+  position: relative;
+  max-width: 570px;
+}
+
+.founder-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 25%;
+}
+
+.founder-photo-caption {
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  background: rgba(23, 37, 29, 0.88);
+  color: #f3f0e7;
+  padding: 11px 14px;
+  font-size: 8px;
+  letter-spacing: 0.2em;
+}
+
+.founder-copy > div > p:not(.eyebrow) {
+  font-size: 14px;
+  line-height: 1.9;
+  color: #626d60;
+  max-width: 430px;
+  margin: 25px 0;
+}
+
+@media (max-width: 650px) {
+  .founder {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .founder-photo-wrap {
+    max-width: none;
+  }
+
+  .founder-photo {
+    aspect-ratio: 4 / 4.5;
+  }
+
+  .founder-copy .display {
+    font-size: 52px;
+  }
+}
